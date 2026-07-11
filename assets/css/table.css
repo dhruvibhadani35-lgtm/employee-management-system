@@ -1,0 +1,119 @@
+/* Table Container Card */
+.table-card {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    margin-top: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+td {
+    padding: 16px 24px;
+    color: var(--text-main);
+    font-size: 0.95rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Zebra Striping with very soft color */
+tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+tr {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+tr:hover {
+    background-color: #f1f5f9 !important;
+}
+
+/* Selected row style */
+tr.selected {
+    background-color: #e0e7ff !important;
+}
+
+tr.selected td {
+    color: #312e81;
+    border-bottom-color: #c7d2fe;
+}
+
+/* Avatar Photo style */
+td img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--border);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Inline Actions styling */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.btn-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: transparent;
+}
+
+.edit-btn {
+    color: var(--primary);
+    background-color: var(--primary-light);
+    border-color: transparent;
+}
+
+.edit-btn:hover {
+    background-color: var(--primary);
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+.delete-btn {
+    color: var(--danger);
+    background-color: #fef2f2;
+    border-color: transparent;
+}
+
+.delete-btn:hover {
+    background-color: var(--danger);
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}

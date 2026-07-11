@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee List</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/form.css">
+    <link rel="stylesheet" href="assets/css/table.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Page Title -->
+    <div class="page-title">
+        <h1>Employee Directory</h1>
+    </div>
+
+    <!-- Navigation -->
+    <div class="top-menu">
+        <a href="index.html" class="menu-btn">
+            Registration
+        </a>
+        <a href="view.html" class="menu-btn active">
+            View
+        </a>
+    </div>
+
+    <!-- Table Card -->
+    <div class="table-card">
+        <table id="employeeTable">
+            <thead>
+                <tr>
+                    <th>Photo</th>
+                    <th>Employee ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Designation</th>
+                    <th>Mobile</th>
+                    <th>Email</th>
+                    <th style="width: 180px;">Actions</th>
+                </tr>
+            </thead>
+            <tbody id="employeeBody">
+                <!-- Data will load here dynamically -->
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="api/config.js"></script>
+<script src="api/http.js"></script>
+<script src="api/employee.api.js"></script>
+<script src="assets/js/view.js"></script>
+
+</body>
+</html>

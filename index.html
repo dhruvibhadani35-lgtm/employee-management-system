@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/form.css">
+    <link rel="stylesheet" href="assets/css/validation.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Page Title -->
+        <div class="page-title">
+            <h1 id="formHeading">Employee Registration Form</h1>
+        </div>
+
+        <!-- Navigation -->
+        <div class="top-menu">
+            <a href="index.html" class="menu-btn active">
+                Registration
+            </a>
+            <a href="view.html" class="menu-btn">
+                View
+            </a>
+        </div>
+
+        <!-- Registration Card -->
+        <div class="registration-card">
+            <form id="employeeForm" novalidate>
+                
+                <!-- ================= Personal Information Start ================= -->
+                <section class="form-section">
+                    <h2 class="section-title">Personal Information</h2>
+                    <div class="form-row">
+                        <!-- Profile Image -->
+                        <div class="form-group image-group">
+                            <label for="profilePhoto">Profile Photo</label>
+                            <input type="file" id="profilePhoto" accept="image/*">
+                            <img id="previewImage" class="profile-preview" src="https://placehold.co/120x120?text=Photo" alt="Profile Preview">
+                        </div>
+                        
+                        <!-- First Name -->
+                        <div class="form-group">
+                            <label for="firstName">First Name <span>*</span></label>
+                            <input type="text" id="firstName" placeholder="Enter First Name">
+                            <small id="firstNameError" class="error"></small>
+                        </div>
+
+                        <!-- Middle Name -->
+                        <div class="form-group">
+                            <label for="middleName">Middle Name</label>
+                            <input type="text" id="middleName" placeholder="Enter Middle Name">
+                        </div>
+
+                        <!-- Last Name -->
+                        <div class="form-group">
+                            <label for="lastName">Last Name <span>*</span></label>
+                            <input type="text" id="lastName" placeholder="Enter Last Name">
+                            <small id="lastNameError" class="error"></small>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= Contact Information Start ================= -->
+                <section class="form-section">
+                    <h2 class="section-title">Contact Information</h2>
+                    <div class="form-row">
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label for="email">Email Address <span>*</span></label>
+                            <input type="email" id="email" placeholder="Enter Email Address">
+                            <small id="emailError" class="error"></small>
+                        </div>
+
+                        <!-- Mobile -->
+                        <div class="form-group">
+                            <label for="mobile">Mobile Number <span>*</span></label>
+                            <input type="tel" id="mobile" maxlength="10" placeholder="Enter Mobile Number">
+                            <small id="mobileError" class="error"></small>
+                        </div>
+
+                        <!-- Alternate Mobile -->
+                        <div class="form-group">
+                            <label for="alternateMobile">Alternate Mobile</label>
+                            <input type="tel" id="alternateMobile" maxlength="10" placeholder="Enter Alternate Mobile">
+                        </div>
+
+                        <!-- Gender -->
+                        <div class="form-group">
+                            <label>Gender <span>*</span></label>
+                            <div class="radio-group">
+                                <label>
+                                    <input type="radio" name="gender" value="Male"> Male
+                                </label>
+                                <label>
+                                    <input type="radio" name="gender" value="Female"> Female
+                                </label>
+                                <label>
+                                    <input type="radio" name="gender" value="Other"> Other
+                                </label>
+                            </div>
+                            <small id="genderError" class="error"></small>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= Professional Information ================= -->
+                <section class="form-section">
+                    <h2 class="section-title">Professional Information</h2>
+                    <div class="form-row">
+                        <!-- Employee ID -->
+                        <div class="form-group">
+                            <label for="employeeId">Employee ID <span>*</span></label>
+                            <input type="text" id="employeeId" placeholder="Enter Employee ID">
+                            <small id="employeeIdError" class="error"></small>
+                        </div>
+
+                        <!-- Department -->
+                        <div class="form-group">
+                            <label for="department">Department <span>*</span></label>
+                            <select id="department">
+                                <option value="">Select Department</option>
+                                <option value="HR">HR</option>
+                                <option value="Developer">Developer</option>
+                                <option value="Designer">Designer</option>
+                                <option value="Tester">Tester</option>
+                                <option value="Sales">Sales</option>
+                                <option value="Marketing">Marketing</option>
+                            </select>
+                            <small id="departmentError" class="error"></small>
+                        </div>
+
+                        <!-- Designation -->
+                        <div class="form-group">
+                            <label for="designation">Designation <span>*</span></label>
+                            <input type="text" id="designation" placeholder="Enter Designation">
+                            <small id="designationError" class="error"></small>
+                        </div>
+
+                        <!-- Joining Date -->
+                        <div class="form-group">
+                            <label for="joiningDate">Joining Date <span>*</span></label>
+                            <input type="date" id="joiningDate">
+                            <small id="joiningDateError" class="error"></small>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= Personal Details ================= -->
+                <section class="form-section">
+                    <h2 class="section-title">Personal Details</h2>
+                    <div class="form-row">
+                        <!-- DOB -->
+                        <div class="form-group">
+                            <label for="dob">Birth Date <span>*</span></label>
+                            <input type="date" id="dob">
+                            <small id="dobError" class="error"></small>
+                        </div>
+
+                        <!-- Blood Group -->
+                        <div class="form-group">
+                            <label for="blood">Blood Group</label>
+                            <select id="blood">
+                                <option value="">Select</option>
+                                <option value="A+">A+</option>
+                                <option value="A-">A-</option>
+                                <option value="B+">B+</option>
+                                <option value="B-">B-</option>
+                                <option value="AB+">AB+</option>
+                                <option value="AB-">AB-</option>
+                                <option value="O+">O+</option>
+                                <option value="O-">O-</option>
+                            </select>
+                        </div>
+
+                        <!-- Marital Status -->
+                        <div class="form-group">
+                            <label for="marital">Marital Status</label>
+                            <select id="marital">
+                                <option value="">Select</option>
+                                <option value="Single">Single</option>
+                                <option value="Married">Married</option>
+                            </select>
+                        </div>
+
+                        <!-- Salary -->
+                        <div class="form-group">
+                            <label for="salary">Salary <span>*</span></label>
+                            <input type="number" id="salary" placeholder="Enter Salary">
+                            <small id="salaryError" class="error"></small>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= Address Information ================= -->
+                <section class="form-section">
+                    <h2 class="section-title">Address Information</h2>
+                    <div class="form-row">
+                        <!-- Address -->
+                        <div class="form-group" style="grid-column: span 2;">
+                            <label for="address">Address <span>*</span></label>
+                            <textarea id="address" placeholder="Enter Address"></textarea>
+                            <small id="addressError" class="error"></small>
+                        </div>
+
+                        <!-- City -->
+                        <div class="form-group">
+                            <label for="city">City <span>*</span></label>
+                            <input type="text" id="city" placeholder="Enter City">
+                            <small id="cityError" class="error"></small>
+                        </div>
+
+                        <!-- State -->
+                        <div class="form-group">
+                            <label for="state">State <span>*</span></label>
+                            <input type="text" id="state" placeholder="Enter State">
+                            <small id="stateError" class="error"></small>
+                        </div>
+
+                        <!-- Pincode -->
+                        <div class="form-group">
+                            <label for="pincode">Pincode <span>*</span></label>
+                            <input type="number" id="pincode" placeholder="Enter Pincode">
+                            <small id="pincodeError" class="error"></small>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= Education & Skills ================= -->
+                <section class="form-section">
+                    <h2 class="section-title">Education & Skills Information</h2>
+                    <div class="form-row">
+                        <!-- Qualification -->
+                        <div class="form-group">
+                            <label for="qualification">Qualification</label>
+                            <select id="qualification">
+                                <option value="">Select</option>
+                                <option value="10th">10th</option>
+                                <option value="12th">12th</option>
+                                <option value="Diploma">Diploma</option>
+                                <option value="BCA">BCA</option>
+                                <option value="B.Sc">B.Sc</option>
+                                <option value="B.Tech">B.Tech</option>
+                                <option value="MCA">MCA</option>
+                                <option value="M.Tech">M.Tech</option>
+                            </select>
+                        </div>
+
+                        <!-- Experience -->
+                        <div class="form-group">
+                            <label for="experience">Experience (Years)</label>
+                            <input type="number" id="experience" placeholder="Years">
+                        </div>
+
+                        <!-- Skills -->
+                        <div class="form-group">
+                            <label>Skills</label>
+                            <div class="radio-group">
+                                <label>
+                                    <input type="checkbox" name="skills" value="HTML"> HTML
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="skills" value="CSS"> CSS
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Employment Type -->
+                        <div class="form-group">
+                            <label for="employment">Employment Type</label>
+                            <select id="employment">
+                                <option value="Full Time">Full Time</option>
+                                <option value="Part Time">Part Time</option>
+                                <option value="Intern">Intern</option>
+                                <option value="Contract">Contract</option>
+                            </select>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Form Submit Actions -->
+                <div class="form-actions">
+                    <button type="submit" id="saveBtn" class="btn btn-primary">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="api/config.js"></script>
+    <script src="api/http.js"></script>
+    <script src="api/employee.api.js"></script>
+    <script src="assets/js/register.js"></script>
+</body>
+
+</html>
